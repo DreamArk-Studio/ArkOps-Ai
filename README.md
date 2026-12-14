@@ -34,7 +34,7 @@
 
 ### 安装步骤
 
-1. **下载插件**：从 [Releases](https://github.com/DreamArk-Studio/ArkOps-Ai/releases) 页面下载最新的 `ArkOps-Ai-2.0.0.jar`
+1. **下载插件**：从 [GitHub Releases](https://github.com/DreamArk-Studio/ArkOps-Ai/releases) 下载与你的服务端兼容的 `.jar` 文件。
 2. **部署插件**：将 jar 文件放入服务器的 `plugins` 文件夹
 3. **启动服务器**：启动或重启 Minecraft 服务器
 4. **配置插件**：编辑 `plugins/ArkOps-Ai/config.yml` 配置文件
